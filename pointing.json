@@ -1,0 +1,10 @@
+{
+  "frame": "ICRS",
+  "targets": [
+    {
+      "name": "U Geminorum",
+      "ra_deg": 118.771802,
+      "dec_deg": 22.001401
+    }
+  ]
+}
