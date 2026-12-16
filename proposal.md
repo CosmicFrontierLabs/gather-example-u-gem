@@ -26,6 +26,10 @@ Compare a constant-color model with a decline toward the measured quiescent colo
 
 Release calibrated epoch spectra, color ratios and covariance, timing/quality masks, an optical trigger chronology, and scripts reproducing the constant-versus-decline comparison. Report a late lower bound on the recovery time if the final epoch is still blue, or an upper bound on any near-UV color excess if no evolution is detected.
 
+## Sky position
+
+The map marks U Geminorum at ICRS right ascension 118.771802° and declination +22.001401° (catalog position at epoch J2000.0). The accreting binary is unresolved at this pointing. [SIMBAD catalog position](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=U+Gem)
+
 ## Scientific starting points
 
 - [HST/COS observations of U Gem after a wide outburst](https://doi.org/10.3847/1538-4357/aa9616)
